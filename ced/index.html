@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1017">
+  <meta name="description" content="CED is a desktop code editor written in C99 with built-in Git, an integrated terminal, and language server support.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CED — Desktop code editor">
+  <meta property="og:description" content="One workspace for editing code, using Git, running a shell, and working with language servers.">
+  <meta property="og:url" content="https://viniciusfonseca.github.io/ced/">
+  <meta property="og:image" content="https://viniciusfonseca.github.io/ced/assets/ced-interface.webp">
+  <meta property="og:image:alt" content="The CED interface showing the file explorer and an open C project">
+  <title>CED — Desktop code editor</title>
+  <link rel="canonical" href="https://viniciusfonseca.github.io/ced/">
+  <link rel="icon" href="assets/ced-icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Skip to content</a>
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="CED, home">
+        <img src="assets/ced-icon.png" width="34" height="34" alt="">
+        <span>CED</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#recursos">Features</a>
+        <a href="#instalacao">Installation</a>
+        <a class="nav-source" href="https://github.com/viniciusfonseca/ced">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-rule"></span> Desktop code editor</p>
+          <h1 id="hero-title">Your code.<br><span>Your space.</span></h1>
+          <p class="hero-description">A code editor written in C99 with an integrated terminal, Git, and language tools in one workspace.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#instalacao">Install CED</a>
+            <a class="button button-secondary" href="https://github.com/viniciusfonseca/ced">View source code</a>
+          </div>
+          <p class="hero-platforms"><span class="icon" aria-hidden="true">&#xe11d;</span> macOS and Linux</p>
+        </div>
+
+        <figure class="workspace">
+          <img src="assets/ced-interface.webp" width="1080" height="744" alt="CED window showing the file tree on the left, C code in the editor, and clangd active in the status bar.">
+          <figcaption>
+            <span>CED with a C project open</span>
+            <a href="assets/ced-interface.webp">View full-size screenshot</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="features" id="recursos" aria-labelledby="features-title">
+      <div class="container">
+        <p class="eyebrow"><span class="eyebrow-rule"></span> Features</p>
+        <h2 id="features-title">From first edit to commit.</h2>
+        <div class="feature-grid">
+          <article class="feature">
+            <span class="icon feature-icon" aria-hidden="true">&#xe093;</span>
+            <h3>Code editing</h3>
+            <p>Reorder tabs, read code with syntax highlighting and line numbers, and run commands from the keyboard with the command palette.</p>
+          </article>
+          <article class="feature">
+            <span class="icon feature-icon" aria-hidden="true">&#xe151;</span>
+            <h3>Files and search</h3>
+            <p>Browse the project tree and search in the background. Click a result to open the file at the matching line and column.</p>
+          </article>
+          <article class="feature">
+            <span class="icon feature-icon" aria-hidden="true">&#xe0e2;</span>
+            <h3>Built-in Git</h3>
+            <p>Compare changes side by side, stage files for a commit, and push or pull from the editor.</p>
+          </article>
+          <article class="feature">
+            <span class="icon feature-icon" aria-hidden="true">&#xe181;</span>
+            <h3>Integrated terminal</h3>
+            <p>Open a shell in the project folder. Move the panel to the right or bottom while keeping the session running.</p>
+          </article>
+          <article class="feature">
+            <span class="icon feature-icon" aria-hidden="true">&#xe1b4;</span>
+            <h3>Language server support</h3>
+            <p>Get diagnostics, completion, and go-to-definition with clangd for C and C++. Experimental extensions add support for Java and Kotlin.</p>
+          </article>
+          <article class="feature">
+            <span class="icon feature-icon" aria-hidden="true">&#xe0c0;</span>
+            <h3>Markdown preview</h3>
+            <p>Preview rendered headings, lists, tables, and code blocks as you edit, even before saving.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="installation" id="instalacao" aria-labelledby="install-title">
+      <div class="container install-inner">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-rule"></span> Installation</p>
+          <h2 id="install-title">Install CED.</h2>
+          <p>The installer builds CED from source and installs it for your user account. It needs Git, GNU Make, CMake 3.20 or later, a C compiler, and Perl 5. On Linux, install the X11 development headers too.</p>
+          <p class="install-destinations">Launch <code>~/.local/bin/ced</code> or open <code>~/Applications/CED.app</code> on macOS.</p>
+          <p class="install-links">
+            <a href="install.sh" download="ced-install.sh">Download installer</a>
+            <a href="https://github.com/viniciusfonseca/ced#install">Installation options</a>
+            <a href="https://github.com/viniciusfonseca/ced/blob/main/docker/WINDOWS.md">Experimental Windows builds</a>
+          </p>
+        </div>
+        <div class="command-block">
+          <div class="command-header">
+            <span><span class="icon" aria-hidden="true">&#xe181;</span> Terminal</span>
+            <button class="copy-button" type="button" hidden><span class="icon" aria-hidden="true">&#xe09e;</span> Copy</button>
+          </div>
+          <pre><code id="install-commands">curl -fsSL https://viniciusfonseca.github.io/ced/install.sh | sh</code></pre>
+          <p class="copy-status" role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#inicio" aria-label="CED, back to top">
+        <img src="assets/ced-icon.png" width="30" height="30" alt="">
+        <span>CED</span>
+      </a>
+      <p>Written in C99 with <a href="https://github.com/yappologistic/CUI">CUI</a>.</p>
+      <nav aria-label="Project links">
+        <a href="https://github.com/viniciusfonseca/ced#ced">Documentation</a>
+        <a href="https://github.com/viniciusfonseca/ced/blob/main/docs/extensions.md">Extensions</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
